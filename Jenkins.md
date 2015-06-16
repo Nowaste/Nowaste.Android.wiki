@@ -9,4 +9,5 @@ and
     /opt/android-sdk-linux/tools/android update sdk --no-ui --all --filter extra-android-m2repository,extra-android-support,extra-google-google_play_services,extra-google-m2repository,extra-google-webdriver
 
 To make aapt work on 64bits unix system, you need to install 2 libs:
+
 `sudo apt-get install lib32stdc++6 lib32z1`
