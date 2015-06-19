@@ -1,3 +1,4 @@
+# Android
 To make Android work, you need to install [SDK Tools](https://developer.android.com/sdk/index.html#Other)
 
 and install elements with the following command lines:
@@ -11,3 +12,10 @@ and
 To make aapt work on 64bits unix system, you need to install 2 libs:
 
 `sudo apt-get install lib32stdc++6 lib32z1`
+
+#GitHub Plugin
+
+To allow the github plugin to work, you need to configure the URL of your projet without the `.git`
+Indeed, when using https, the plugin doesn't add the extension at the end of the URL.
+
+![](https://i.imgur.com/evMMluv.png)
