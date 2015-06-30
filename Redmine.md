@@ -2,6 +2,8 @@
 
 [Unicorn](http://slunked.com/redmine-on-debian-6-with-unicorn-and-nginx/all/1)
 
+`sudo unicorn_rails -E production -c /usr/share/redmine/config/unicorn.rb&`
+
 [Upgrade / Backup](http://www.redmine.org/projects/redmine/wiki/RedmineUpgrade)
 
 [Plugins](http://www.redmine.org/projects/redmine/wiki/Plugins)
